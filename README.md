@@ -28,6 +28,18 @@ relying on a feature.
 Public source is not automatically licensed for reuse. Check each repository's
 `LICENSE`; only explicitly licensed projects grant the reuse terms stated there.
 
+## Project comparison
+
+| Project | Best fit | Current status | Documentation and releases |
+|---|---|---|---|
+| [MedoDPI](https://github.com/dpitools/DPI) | Packet analysis and DPI research | 57 methods are catalogued; offline analysis is available, while live browser adapters are experimental and method/platform-specific. | [Method status](https://github.com/dpitools/DPI/blob/main/docs/feature-status.md) · [Platform matrix](https://github.com/dpitools/DPI/blob/main/docs/PLATFORM_CAPABILITY_MATRIX.md) · [Releases](https://github.com/dpitools/DPI/releases) |
+| [Warpnest](https://github.com/dpitools/Warpnest) | Trying multiple connectivity engines from one client | Network-free tests cover core behavior; real engine connections depend on providers and networks. No tagged release is published. | [README and setup guide](https://github.com/dpitools/Warpnest#readme) · [Releases](https://github.com/dpitools/Warpnest/releases) |
+| [MedoVPN-Bridge](https://github.com/dpitools/MedoVPN-Bridge) | A client connected to separately deployed relay services | v3.3 is published. Availability depends on network conditions and the deployed Google Apps Script and Cloudflare Worker components. | [README and build guide](https://github.com/dpitools/MedoVPN-Bridge#readme) · [Releases](https://github.com/dpitools/MedoVPN-Bridge/releases) |
+
+These are different kinds of projects, not interchangeable products. No
+end-to-end video demonstrations are linked from this profile yet; demos and
+performance claims should include a dated procedure and reproducible evidence.
+
 ## 🚀 Featured Projects
 
 ### [MedoDPI](https://github.com/dpitools/DPI)
@@ -118,7 +130,10 @@ Other original projects include:
 
 - [MedoVPN-Direct](https://github.com/dpitools/MedoVPN-Direct)
 - [Bale-VPN](https://github.com/dpitools/Bale-VPN)
+- [Domain-Fronting-app-vpn](https://github.com/dpitools/Domain-Fronting-app-vpn)
+- [Mikrotik-Load-Balance-Configs](https://github.com/dpitools/Mikrotik-Load-Balance-Configs)
 - [Network-Monitoring-App](https://github.com/dpitools/Network-Monitoring-App)
+- [vercel-proxy-last](https://github.com/dpitools/vercel-proxy-last)
 
 Forks are retained for reference only; none is actively maintained by dpitools.
 They are listed separately below and are not part of the current project lineup.
