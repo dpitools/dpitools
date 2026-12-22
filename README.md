@@ -2,7 +2,7 @@
 
 ### Open Internet Engineering · Network Research · Resilient Connectivity
 
-Independent engineering projects focused on internet accessibility, network research, and resilient connectivity.
+Open-source networking projects by an independent developer: deep packet inspection (DPI) research and traffic analysis, VPN and proxy software, DNS, and internet accessibility.
 
 I build and investigate technologies that help people understand network restrictions, analyze traffic behavior, and experiment with alternative connectivity methods.
 
