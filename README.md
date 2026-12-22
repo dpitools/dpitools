@@ -158,4 +158,4 @@ For security-sensitive reports, avoid publishing credentials, private keys, or e
 
 **Maintainer:** [@dpitools](https://github.com/dpitools)
 
-**Mission:** Building open-source technologies for a more accessible, resilient, and open internet.# .github
+**Mission:** Building open-source technologies for a more accessible, resilient, and open internet.
